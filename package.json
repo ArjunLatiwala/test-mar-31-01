@@ -1,0 +1,23 @@
+{
+  "name": "bulletproof-react",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A simple, scalable, and powerful architecture for building production ready React applications.",
+  "scripts": {
+    "prepare": "husky || true",
+    "test:smoke": "node --test",
+    "test:newman": "node tests/run-newman-cloud.mjs",
+    "test:all": "npm run test:smoke && npm run test:newman"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/eslint-plugin": "^8.58.0",
+    "@typescript-eslint/parser": "^8.58.0",
+    "cs-setup": "github:HUSAINTRIVEDI52/pkg#Latest-testing",
+    "eslint": "^10.1.0",
+    "sonarqube-scanner": "^4.3.5",
+    "typescript-eslint": "^8.58.0"
+  },
+  "author": "alan2207",
+  "license": "MIT"
+}
